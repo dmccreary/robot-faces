@@ -1,7 +1,7 @@
 ---
 title: Potentiometer ADC Mapping Visualizer
 description: Interactive p5.js MicroSim for potentiometer adc mapping visualizer.
-image: /sims/potentiometer-adc-mapping-visualizer/potentiometer-adc-mapping-visualizer.png
+image: sims/potentiometer-adc-mapping-visualizer/potentiometer-adc-mapping-visualizer.png
 og:image: /sims/potentiometer-adc-mapping-visualizer/potentiometer-adc-mapping-visualizer.png
 twitter:image: /sims/potentiometer-adc-mapping-visualizer/potentiometer-adc-mapping-visualizer.png
 social:

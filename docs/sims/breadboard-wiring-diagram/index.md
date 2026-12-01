@@ -1,7 +1,7 @@
 ---
 title: Interactive Breadboard Wiring Diagram
 description: Interactive p5.js MicroSim for interactive breadboard wiring diagram.
-image: /sims/breadboard-wiring-diagram/breadboard-wiring-diagram.png
+image: sims/breadboard-wiring-diagram/breadboard-wiring-diagram.png
 og:image: /sims/breadboard-wiring-diagram/breadboard-wiring-diagram.png
 twitter:image: /sims/breadboard-wiring-diagram/breadboard-wiring-diagram.png
 social:

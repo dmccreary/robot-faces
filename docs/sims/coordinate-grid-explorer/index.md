@@ -1,7 +1,7 @@
 ---
 title: Coordinate Grid Explorer
 description: Interactive p5.js MicroSim for coordinate grid explorer.
-image: /sims/coordinate-grid-explorer/coordinate-grid-explorer.png
+image: sims/coordinate-grid-explorer/coordinate-grid-explorer.png
 og:image: /sims/coordinate-grid-explorer/coordinate-grid-explorer.png
 twitter:image: /sims/coordinate-grid-explorer/coordinate-grid-explorer.png
 social:

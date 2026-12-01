@@ -1,7 +1,7 @@
 ---
 title: Convex vs Concave Shape Classifier
 description: Interactive p5.js MicroSim for convex vs concave shape classifier.
-image: /sims/convex-concave-shape-classifier/convex-concave-shape-classifier.png
+image: sims/convex-concave-shape-classifier/convex-concave-shape-classifier.png
 og:image: /sims/convex-concave-shape-classifier/convex-concave-shape-classifier.png
 twitter:image: /sims/convex-concave-shape-classifier/convex-concave-shape-classifier.png
 social:

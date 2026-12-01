@@ -1,7 +1,7 @@
 ---
 title: The Mirror That Wouldn't See Her - Joy Buolamwini's Fight for Fair AI
 description: A graphic-novel story of how a graduate student's white mask revealed a hidden bias in facial-analysis AI, leading to the Gender Shades study and real industry change.
-image: /stories/joy-buolamwini/cover.png
+image: stories/joy-buolamwini/cover.png
 og:image: /stories/joy-buolamwini/cover.png
 twitter:image: /stories/joy-buolamwini/cover.png
 social:

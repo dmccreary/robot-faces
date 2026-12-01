@@ -1,7 +1,7 @@
 ---
 title: List vs Tuple vs Dictionary Comparison
 description: Interactive HTML/CSS/JS MicroSim for list vs tuple vs dictionary comparison.
-image: /sims/collection-types-comparison-infographic/collection-types-comparison-infographic.png
+image: sims/collection-types-comparison-infographic/collection-types-comparison-infographic.png
 og:image: /sims/collection-types-comparison-infographic/collection-types-comparison-infographic.png
 twitter:image: /sims/collection-types-comparison-infographic/collection-types-comparison-infographic.png
 social:

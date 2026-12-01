@@ -1,7 +1,7 @@
 ---
 title: RGB565 Bit-Packing Visualizer
 description: Interactive p5.js MicroSim for rgb565 bit-packing visualizer.
-image: /sims/rgb565-bit-packing-visualizer/rgb565-bit-packing-visualizer.png
+image: sims/rgb565-bit-packing-visualizer/rgb565-bit-packing-visualizer.png
 og:image: /sims/rgb565-bit-packing-visualizer/rgb565-bit-packing-visualizer.png
 twitter:image: /sims/rgb565-bit-packing-visualizer/rgb565-bit-packing-visualizer.png
 social:

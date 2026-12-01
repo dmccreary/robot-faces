@@ -1,5 +1,5 @@
 ---
-title: MicroPython Fundamentals II: Functions & the FrameBuf Module
+title: "MicroPython Fundamentals II: Functions & the FrameBuf Module"
 description: An introduction to conditional logic, function definitions with parameters and return values, bitwise operators, string formatting, and a first conceptual look at the FrameBuf module.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-27 14:12:02

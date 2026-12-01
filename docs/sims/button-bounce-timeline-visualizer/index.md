@@ -1,7 +1,7 @@
 ---
 title: Button Bounce Timeline Visualizer
 description: Interactive p5.js MicroSim for button bounce timeline visualizer.
-image: /sims/button-bounce-timeline-visualizer/button-bounce-timeline-visualizer.png
+image: sims/button-bounce-timeline-visualizer/button-bounce-timeline-visualizer.png
 og:image: /sims/button-bounce-timeline-visualizer/button-bounce-timeline-visualizer.png
 twitter:image: /sims/button-bounce-timeline-visualizer/button-bounce-timeline-visualizer.png
 social:

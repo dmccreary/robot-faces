@@ -1,7 +1,7 @@
 ---
 title: Ambiguous Expression Confusability Sorter
 description: Interactive p5.js MicroSim for ambiguous expression confusability sorter.
-image: /sims/ambiguous-expression-confusability-sorter/ambiguous-expression-confusability-sorter.png
+image: sims/ambiguous-expression-confusability-sorter/ambiguous-expression-confusability-sorter.png
 og:image: /sims/ambiguous-expression-confusability-sorter/ambiguous-expression-confusability-sorter.png
 twitter:image: /sims/ambiguous-expression-confusability-sorter/ambiguous-expression-confusability-sorter.png
 social:

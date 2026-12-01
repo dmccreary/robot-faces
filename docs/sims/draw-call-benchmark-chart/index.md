@@ -1,7 +1,7 @@
 ---
 title: Draw Call Benchmark Chart
 description: Interactive Chart.js MicroSim for draw call benchmark chart.
-image: /sims/draw-call-benchmark-chart/draw-call-benchmark-chart.png
+image: sims/draw-call-benchmark-chart/draw-call-benchmark-chart.png
 og:image: /sims/draw-call-benchmark-chart/draw-call-benchmark-chart.png
 twitter:image: /sims/draw-call-benchmark-chart/draw-call-benchmark-chart.png
 social:

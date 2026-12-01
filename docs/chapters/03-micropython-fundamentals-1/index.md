@@ -1,5 +1,5 @@
 ---
-title: MicroPython Fundamentals I: Syntax, Data & Loops
+title: "MicroPython Fundamentals I: Syntax, Data & Loops"
 description: An introduction to the Thonny IDE and the MicroPython REPL, plus the core language building blocks of variables, data types, comments, indentation, loops, imports, and collections.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-27 14:06:50

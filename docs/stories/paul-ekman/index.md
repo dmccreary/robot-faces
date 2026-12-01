@@ -1,7 +1,7 @@
 ---
-title: Mapping the Human Face: Paul Ekman and the Science of Expression
+title: "Mapping the Human Face: Paul Ekman and the Science of Expression"
 description: In the highlands of Papua New Guinea and a California mirror lab, Paul Ekman turned fleeting facial movement into a measurement system that still shapes how robot faces are designed today.
-image: /stories/paul-ekman/cover.png
+image: stories/paul-ekman/cover.png
 og:image: /stories/paul-ekman/cover.png
 twitter:image: /stories/paul-ekman/cover.png
 social:

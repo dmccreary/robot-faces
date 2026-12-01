@@ -1,7 +1,7 @@
 ---
 title: Predict the Return Value Tracer
 description: Interactive p5.js MicroSim for predict the return value tracer.
-image: /sims/predict-return-value-tracer/predict-return-value-tracer.png
+image: sims/predict-return-value-tracer/predict-return-value-tracer.png
 og:image: /sims/predict-return-value-tracer/predict-return-value-tracer.png
 twitter:image: /sims/predict-return-value-tracer/predict-return-value-tracer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Signal Beneath the Noise - Rosalind Picard's Affective Computing
 description: A graphic-novel story of how Rosalind Picard risked her reputation to argue that emotion is not noise but essential data, launching the field of affective computing.
-image: /stories/rosalind-picard/cover.png
+image: stories/rosalind-picard/cover.png
 og:image: /stories/rosalind-picard/cover.png
 twitter:image: /stories/rosalind-picard/cover.png
 social:

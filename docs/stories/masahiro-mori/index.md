@@ -1,7 +1,7 @@
 ---
 title: The Valley He Wouldn't Cross - Masahiro Mori's Uncanny Valley
 description: A graphic-novel story of how Masahiro Mori's ignored 1970 essay on an eerie dip in human likeness became robotics' most famous design warning, and stayed a hypothesis, not a law.
-image: /stories/masahiro-mori/cover.png
+image: stories/masahiro-mori/cover.png
 og:image: /stories/masahiro-mori/cover.png
 twitter:image: /stories/masahiro-mori/cover.png
 social:

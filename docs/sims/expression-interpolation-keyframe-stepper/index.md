@@ -1,7 +1,7 @@
 ---
 title: Expression Interpolation Keyframe Stepper
 description: Interactive p5.js MicroSim for expression interpolation keyframe stepper.
-image: /sims/expression-interpolation-keyframe-stepper/expression-interpolation-keyframe-stepper.png
+image: sims/expression-interpolation-keyframe-stepper/expression-interpolation-keyframe-stepper.png
 og:image: /sims/expression-interpolation-keyframe-stepper/expression-interpolation-keyframe-stepper.png
 twitter:image: /sims/expression-interpolation-keyframe-stepper/expression-interpolation-keyframe-stepper.png
 social:

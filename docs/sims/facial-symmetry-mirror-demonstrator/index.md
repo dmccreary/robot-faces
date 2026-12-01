@@ -1,7 +1,7 @@
 ---
 title: Facial Symmetry Mirror Demonstrator
 description: Interactive p5.js MicroSim for facial symmetry mirror demonstrator.
-image: /sims/facial-symmetry-mirror-demonstrator/facial-symmetry-mirror-demonstrator.png
+image: sims/facial-symmetry-mirror-demonstrator/facial-symmetry-mirror-demonstrator.png
 og:image: /sims/facial-symmetry-mirror-demonstrator/facial-symmetry-mirror-demonstrator.png
 twitter:image: /sims/facial-symmetry-mirror-demonstrator/facial-symmetry-mirror-demonstrator.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Computational Thinking Concept Map
 description: Interactive vis-network MicroSim for computational thinking concept map.
-image: /sims/computational-thinking-concept-map/computational-thinking-concept-map.png
+image: sims/computational-thinking-concept-map/computational-thinking-concept-map.png
 og:image: /sims/computational-thinking-concept-map/computational-thinking-concept-map.png
 twitter:image: /sims/computational-thinking-concept-map/computational-thinking-concept-map.png
 social:

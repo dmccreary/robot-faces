@@ -1,7 +1,7 @@
 ---
 title: Color Wheel Emotion Picker
 description: Interactive p5.js MicroSim for color wheel emotion picker.
-image: /sims/color-wheel-emotion-picker/color-wheel-emotion-picker.png
+image: sims/color-wheel-emotion-picker/color-wheel-emotion-picker.png
 og:image: /sims/color-wheel-emotion-picker/color-wheel-emotion-picker.png
 twitter:image: /sims/color-wheel-emotion-picker/color-wheel-emotion-picker.png
 social:

@@ -1,5 +1,5 @@
 ---
-title: Animating Expressions: Timing & Motion
+title: "Animating Expressions: Timing & Motion"
 description: How to make a robot face move without ever freezing — pacing a blinking, gazing animation with ticks_ms() instead of sleep(), then smoothing transitions between expressions.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-31

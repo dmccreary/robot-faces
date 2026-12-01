@@ -1,7 +1,7 @@
 ---
 title: Poly Point Array Builder
 description: Interactive p5.js MicroSim for poly point array builder.
-image: /sims/poly-point-array-builder/poly-point-array-builder.png
+image: sims/poly-point-array-builder/poly-point-array-builder.png
 og:image: /sims/poly-point-array-builder/poly-point-array-builder.png
 twitter:image: /sims/poly-point-array-builder/poly-point-array-builder.png
 social:

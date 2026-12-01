@@ -1,7 +1,7 @@
 ---
 title: Rubric Rater — Score This Expression
 description: Interactive p5.js MicroSim for rubric rater — score this expression.
-image: /sims/expression-rubric-rater/expression-rubric-rater.png
+image: sims/expression-rubric-rater/expression-rubric-rater.png
 og:image: /sims/expression-rubric-rater/expression-rubric-rater.png
 twitter:image: /sims/expression-rubric-rater/expression-rubric-rater.png
 social:

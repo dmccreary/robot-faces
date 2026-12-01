@@ -1,7 +1,7 @@
 ---
 title: Pull-Up Resistor and Button Simulator
 description: Interactive p5.js MicroSim for pull-up resistor and button simulator.
-image: /sims/pull-up-resistor-simulator/pull-up-resistor-simulator.png
+image: sims/pull-up-resistor-simulator/pull-up-resistor-simulator.png
 og:image: /sims/pull-up-resistor-simulator/pull-up-resistor-simulator.png
 twitter:image: /sims/pull-up-resistor-simulator/pull-up-resistor-simulator.png
 social:

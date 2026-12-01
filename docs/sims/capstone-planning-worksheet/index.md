@@ -1,7 +1,7 @@
 ---
 title: Capstone Planning Worksheet
 description: Interactive p5.js MicroSim for capstone planning worksheet.
-image: /sims/capstone-planning-worksheet/capstone-planning-worksheet.png
+image: sims/capstone-planning-worksheet/capstone-planning-worksheet.png
 og:image: /sims/capstone-planning-worksheet/capstone-planning-worksheet.png
 twitter:image: /sims/capstone-planning-worksheet/capstone-planning-worksheet.png
 social:

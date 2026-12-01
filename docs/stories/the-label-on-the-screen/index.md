@@ -1,7 +1,7 @@
 ---
 title: The Label on the Screen - Naming Feelings to Tame Them
 description: A fictional case study of a robotics-club freshman who borrows a trick from her own code — naming the feeling before reacting — backed by real affect-labeling research.
-image: /stories/the-label-on-the-screen/cover.png
+image: stories/the-label-on-the-screen/cover.png
 og:image: /stories/the-label-on-the-screen/cover.png
 twitter:image: /stories/the-label-on-the-screen/cover.png
 social:

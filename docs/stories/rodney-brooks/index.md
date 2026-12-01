@@ -1,7 +1,7 @@
 ---
 title: No Map, No Plan - How Rodney Brooks Rewired Robotics
 description: A graphic-novel story of how Rodney Brooks defied 1980s AI orthodoxy, built robots that acted without maps or master plans, and inspired social and commercial robotics.
-image: /stories/rodney-brooks/cover.png
+image: stories/rodney-brooks/cover.png
 og:image: /stories/rodney-brooks/cover.png
 twitter:image: /stories/rodney-brooks/cover.png
 social:

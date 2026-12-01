@@ -1,7 +1,7 @@
 ---
 title: Round Display Safe-Area Layout Planner
 description: Interactive p5.js MicroSim for round display safe-area layout planner.
-image: /sims/round-display-safe-area-planner/round-display-safe-area-planner.png
+image: sims/round-display-safe-area-planner/round-display-safe-area-planner.png
 og:image: /sims/round-display-safe-area-planner/round-display-safe-area-planner.png
 twitter:image: /sims/round-display-safe-area-planner/round-display-safe-area-planner.png
 social:

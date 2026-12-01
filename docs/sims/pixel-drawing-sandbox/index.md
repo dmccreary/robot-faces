@@ -1,7 +1,7 @@
 ---
 title: Pixel Drawing Sandbox
 description: Interactive p5.js MicroSim for pixel drawing sandbox.
-image: /sims/pixel-drawing-sandbox/pixel-drawing-sandbox.png
+image: sims/pixel-drawing-sandbox/pixel-drawing-sandbox.png
 og:image: /sims/pixel-drawing-sandbox/pixel-drawing-sandbox.png
 twitter:image: /sims/pixel-drawing-sandbox/pixel-drawing-sandbox.png
 social:

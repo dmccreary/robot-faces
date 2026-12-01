@@ -1,7 +1,7 @@
 ---
 title: Old Workaround vs. New ellipse() Call
 description: Interactive HTML/CSS/JS MicroSim for old workaround vs. new ellipse() call.
-image: /sims/ellipse-workaround-before-after-toggle/ellipse-workaround-before-after-toggle.png
+image: sims/ellipse-workaround-before-after-toggle/ellipse-workaround-before-after-toggle.png
 og:image: /sims/ellipse-workaround-before-after-toggle/ellipse-workaround-before-after-toggle.png
 twitter:image: /sims/ellipse-workaround-before-after-toggle/ellipse-workaround-before-after-toggle.png
 social:

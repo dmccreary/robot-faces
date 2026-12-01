@@ -1,7 +1,7 @@
 ---
 title: Kismet's Gaze - How Cynthia Breazeal Taught a Robot to Read a Room
 description: A 12-panel story of how MIT researcher Cynthia Breazeal built Kismet, a robot head that used gaze, timing, and expression to learn the way human infants and caregivers do.
-image: /stories/cynthia-breazeal/cover.png
+image: stories/cynthia-breazeal/cover.png
 og:image: /stories/cynthia-breazeal/cover.png
 twitter:image: /stories/cynthia-breazeal/cover.png
 social:

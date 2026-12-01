@@ -1,7 +1,7 @@
 ---
 title: Encoder Quadrature Signal Visualizer
 description: Interactive p5.js MicroSim for encoder quadrature signal visualizer.
-image: /sims/encoder-quadrature-signal-visualizer/encoder-quadrature-signal-visualizer.png
+image: sims/encoder-quadrature-signal-visualizer/encoder-quadrature-signal-visualizer.png
 og:image: /sims/encoder-quadrature-signal-visualizer/encoder-quadrature-signal-visualizer.png
 twitter:image: /sims/encoder-quadrature-signal-visualizer/encoder-quadrature-signal-visualizer.png
 social:

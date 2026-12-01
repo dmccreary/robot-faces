@@ -1,7 +1,7 @@
 ---
 title: Face Parameter Slider Playground
 description: Interactive p5.js MicroSim for face parameter slider playground.
-image: /sims/face-parameter-slider-playground/face-parameter-slider-playground.png
+image: sims/face-parameter-slider-playground/face-parameter-slider-playground.png
 og:image: /sims/face-parameter-slider-playground/face-parameter-slider-playground.png
 twitter:image: /sims/face-parameter-slider-playground/face-parameter-slider-playground.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Screen-Based Robot Face Timeline
 description: Interactive vis-timeline MicroSim for screen-based robot face timeline.
-image: /sims/robot-face-timeline-explorer/robot-face-timeline-explorer.png
+image: sims/robot-face-timeline-explorer/robot-face-timeline-explorer.png
 og:image: /sims/robot-face-timeline-explorer/robot-face-timeline-explorer.png
 twitter:image: /sims/robot-face-timeline-explorer/robot-face-timeline-explorer.png
 social:

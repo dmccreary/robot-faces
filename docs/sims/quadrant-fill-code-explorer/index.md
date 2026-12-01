@@ -1,7 +1,7 @@
 ---
 title: Quadrant Fill Code Explorer
 description: Interactive p5.js MicroSim for quadrant fill code explorer.
-image: /sims/quadrant-fill-code-explorer/quadrant-fill-code-explorer.png
+image: sims/quadrant-fill-code-explorer/quadrant-fill-code-explorer.png
 og:image: /sims/quadrant-fill-code-explorer/quadrant-fill-code-explorer.png
 twitter:image: /sims/quadrant-fill-code-explorer/quadrant-fill-code-explorer.png
 social:

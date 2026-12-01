@@ -1,7 +1,7 @@
 ---
 title: Global vs Local Scope Call Stack Explorer
 description: Interactive p5.js MicroSim for global vs local scope call stack explorer.
-image: /sims/scope-call-stack-explorer/scope-call-stack-explorer.png
+image: sims/scope-call-stack-explorer/scope-call-stack-explorer.png
 og:image: /sims/scope-call-stack-explorer/scope-call-stack-explorer.png
 twitter:image: /sims/scope-call-stack-explorer/scope-call-stack-explorer.png
 social:

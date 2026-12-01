@@ -1,7 +1,7 @@
 ---
 title: Blit Transparency Key Visualizer
 description: Interactive p5.js MicroSim for blit transparency key visualizer.
-image: /sims/blit-transparency-key-visualizer/blit-transparency-key-visualizer.png
+image: sims/blit-transparency-key-visualizer/blit-transparency-key-visualizer.png
 og:image: /sims/blit-transparency-key-visualizer/blit-transparency-key-visualizer.png
 twitter:image: /sims/blit-transparency-key-visualizer/blit-transparency-key-visualizer.png
 social:

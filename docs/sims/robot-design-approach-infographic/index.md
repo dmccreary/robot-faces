@@ -1,7 +1,7 @@
 ---
 title: Four Robots, Four Bets on a Screen Face
 description: Interactive HTML/CSS/JS MicroSim for four robots, four bets on a screen face.
-image: /sims/robot-design-approach-infographic/robot-design-approach-infographic.png
+image: sims/robot-design-approach-infographic/robot-design-approach-infographic.png
 og:image: /sims/robot-design-approach-infographic/robot-design-approach-infographic.png
 twitter:image: /sims/robot-design-approach-infographic/robot-design-approach-infographic.png
 social:

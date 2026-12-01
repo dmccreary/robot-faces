@@ -1,7 +1,7 @@
 ---
 title: Sleep vs Ticks Button Miss Simulator
 description: Interactive p5.js MicroSim for sleep vs ticks button miss simulator.
-image: /sims/sleep-vs-ticks-button-miss-simulator/sleep-vs-ticks-button-miss-simulator.png
+image: sims/sleep-vs-ticks-button-miss-simulator/sleep-vs-ticks-button-miss-simulator.png
 og:image: /sims/sleep-vs-ticks-button-miss-simulator/sleep-vs-ticks-button-miss-simulator.png
 twitter:image: /sims/sleep-vs-ticks-button-miss-simulator/sleep-vs-ticks-button-miss-simulator.png
 social:

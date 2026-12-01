@@ -1,7 +1,7 @@
 ---
 title: Face Layout Grid Visualizer
 description: Interactive p5.js MicroSim for face layout grid visualizer.
-image: /sims/face-layout-grid-visualizer/face-layout-grid-visualizer.png
+image: sims/face-layout-grid-visualizer/face-layout-grid-visualizer.png
 og:image: /sims/face-layout-grid-visualizer/face-layout-grid-visualizer.png
 twitter:image: /sims/face-layout-grid-visualizer/face-layout-grid-visualizer.png
 social:

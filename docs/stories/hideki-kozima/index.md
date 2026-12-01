@@ -1,7 +1,7 @@
 ---
 title: Small Robot, Big Attention - Hideki Kozima's Keepon Robot Story
 description: A graphic-novel story of how researcher Hideki Kozima stripped a social robot down to two camera eyes, a microphone nose, and four gentle motions - and it still felt alive.
-image: /stories/hideki-kozima/cover.png
+image: stories/hideki-kozima/cover.png
 og:image: /stories/hideki-kozima/cover.png
 twitter:image: /stories/hideki-kozima/cover.png
 social:

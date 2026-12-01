@@ -1,7 +1,7 @@
 ---
 title: Indentation Error Visualizer
 description: Interactive p5.js MicroSim for indentation error visualizer.
-image: /sims/indentation-error-visualizer/indentation-error-visualizer.png
+image: sims/indentation-error-visualizer/indentation-error-visualizer.png
 og:image: /sims/indentation-error-visualizer/indentation-error-visualizer.png
 twitter:image: /sims/indentation-error-visualizer/indentation-error-visualizer.png
 social:

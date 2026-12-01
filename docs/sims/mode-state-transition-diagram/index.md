@@ -1,7 +1,7 @@
 ---
 title: Mode State Transition Diagram
 description: Interactive vis-network MicroSim for mode state transition diagram.
-image: /sims/mode-state-transition-diagram/mode-state-transition-diagram.png
+image: sims/mode-state-transition-diagram/mode-state-transition-diagram.png
 og:image: /sims/mode-state-transition-diagram/mode-state-transition-diagram.png
 twitter:image: /sims/mode-state-transition-diagram/mode-state-transition-diagram.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Ekman Emotion Feature Map
 description: Interactive p5.js MicroSim for ekman emotion feature map.
-image: /sims/ekman-emotion-feature-map/ekman-emotion-feature-map.png
+image: sims/ekman-emotion-feature-map/ekman-emotion-feature-map.png
 og:image: /sims/ekman-emotion-feature-map/ekman-emotion-feature-map.png
 twitter:image: /sims/ekman-emotion-feature-map/ekman-emotion-feature-map.png
 social:

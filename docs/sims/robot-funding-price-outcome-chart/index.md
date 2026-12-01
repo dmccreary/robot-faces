@@ -1,7 +1,7 @@
 ---
 title: Robot Price and Funding Comparison Chart
 description: Interactive Chart.js MicroSim for robot price and funding comparison chart.
-image: /sims/robot-funding-price-outcome-chart/robot-funding-price-outcome-chart.png
+image: sims/robot-funding-price-outcome-chart/robot-funding-price-outcome-chart.png
 og:image: /sims/robot-funding-price-outcome-chart/robot-funding-price-outcome-chart.png
 twitter:image: /sims/robot-funding-price-outcome-chart/robot-funding-price-outcome-chart.png
 social:

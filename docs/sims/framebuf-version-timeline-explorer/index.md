@@ -1,7 +1,7 @@
 ---
 title: FrameBuf Version Timeline
 description: Interactive vis-timeline MicroSim for framebuf version timeline.
-image: /sims/framebuf-version-timeline-explorer/framebuf-version-timeline-explorer.png
+image: sims/framebuf-version-timeline-explorer/framebuf-version-timeline-explorer.png
 og:image: /sims/framebuf-version-timeline-explorer/framebuf-version-timeline-explorer.png
 twitter:image: /sims/framebuf-version-timeline-explorer/framebuf-version-timeline-explorer.png
 social:

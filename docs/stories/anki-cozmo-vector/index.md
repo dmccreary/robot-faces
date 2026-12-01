@@ -1,7 +1,7 @@
 ---
 title: Bright Eyes, Closed Doors - The Anki Robot Story
 description: A 12-panel story of how Cozmo and Vector made robots feel alive, yet taught schools that delightful technology must also be open, repairable, and sustainable.
-image: /stories/anki-cozmo-vector/cover.png
+image: stories/anki-cozmo-vector/cover.png
 og:image: /stories/anki-cozmo-vector/cover.png
 twitter:image: /stories/anki-cozmo-vector/cover.png
 social:

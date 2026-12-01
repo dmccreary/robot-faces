@@ -1,7 +1,7 @@
 ---
 title: Build This Expression Challenge
 description: Interactive p5.js MicroSim for build this expression challenge.
-image: /sims/expression-parameter-matching-challenge/expression-parameter-matching-challenge.png
+image: sims/expression-parameter-matching-challenge/expression-parameter-matching-challenge.png
 og:image: /sims/expression-parameter-matching-challenge/expression-parameter-matching-challenge.png
 twitter:image: /sims/expression-parameter-matching-challenge/expression-parameter-matching-challenge.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: SPI vs I2C Bus Explorer
 description: Interactive p5.js MicroSim for spi vs i2c bus explorer.
-image: /sims/spi-i2c-bus-explorer/spi-i2c-bus-explorer.png
+image: sims/spi-i2c-bus-explorer/spi-i2c-bus-explorer.png
 og:image: /sims/spi-i2c-bus-explorer/spi-i2c-bus-explorer.png
 twitter:image: /sims/spi-i2c-bus-explorer/spi-i2c-bus-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Expression Recipe Flashcard Gallery
 description: Interactive p5.js MicroSim for expression recipe flashcard gallery.
-image: /sims/expression-recipe-flashcard-gallery/expression-recipe-flashcard-gallery.png
+image: sims/expression-recipe-flashcard-gallery/expression-recipe-flashcard-gallery.png
 og:image: /sims/expression-recipe-flashcard-gallery/expression-recipe-flashcard-gallery.png
 twitter:image: /sims/expression-recipe-flashcard-gallery/expression-recipe-flashcard-gallery.png
 social:

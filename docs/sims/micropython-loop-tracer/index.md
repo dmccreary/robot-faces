@@ -1,7 +1,7 @@
 ---
 title: MicroPython Loop Tracer
 description: Interactive p5.js MicroSim for micropython loop tracer.
-image: /sims/micropython-loop-tracer/micropython-loop-tracer.png
+image: sims/micropython-loop-tracer/micropython-loop-tracer.png
 og:image: /sims/micropython-loop-tracer/micropython-loop-tracer.png
 twitter:image: /sims/micropython-loop-tracer/micropython-loop-tracer.png
 social:

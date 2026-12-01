@@ -1,5 +1,5 @@
 ---
-title: Interactive Controls: Inputs & Concurrency
+title: "Interactive Controls: Inputs & Concurrency"
 description: How to read buttons and potentiometers in MicroPython, choose between polling and interrupts, and use a mode state machine to let a robot face respond to physical controls.
 generated_by: claude skill chapter-content-generator
 date: 2026-07-27 16:01:46

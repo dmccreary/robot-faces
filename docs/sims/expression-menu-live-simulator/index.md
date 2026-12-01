@@ -1,7 +1,7 @@
 ---
 title: Expression Menu Live Simulator
 description: Interactive p5.js MicroSim for expression menu live simulator.
-image: /sims/expression-menu-live-simulator/expression-menu-live-simulator.png
+image: sims/expression-menu-live-simulator/expression-menu-live-simulator.png
 og:image: /sims/expression-menu-live-simulator/expression-menu-live-simulator.png
 twitter:image: /sims/expression-menu-live-simulator/expression-menu-live-simulator.png
 social:

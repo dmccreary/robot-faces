@@ -1,7 +1,7 @@
 ---
 title: Polling vs Interrupt Response Simulator
 description: Interactive p5.js MicroSim for polling vs interrupt response simulator.
-image: /sims/polling-vs-interrupt-response-simulator/polling-vs-interrupt-response-simulator.png
+image: sims/polling-vs-interrupt-response-simulator/polling-vs-interrupt-response-simulator.png
 og:image: /sims/polling-vs-interrupt-response-simulator/polling-vs-interrupt-response-simulator.png
 twitter:image: /sims/polling-vs-interrupt-response-simulator/polling-vs-interrupt-response-simulator.png
 social:

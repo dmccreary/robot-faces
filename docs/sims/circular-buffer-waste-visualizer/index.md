@@ -1,7 +1,7 @@
 ---
 title: Circular Buffer Waste Visualizer
 description: Interactive p5.js MicroSim for circular buffer waste visualizer.
-image: /sims/circular-buffer-waste-visualizer/circular-buffer-waste-visualizer.png
+image: sims/circular-buffer-waste-visualizer/circular-buffer-waste-visualizer.png
 og:image: /sims/circular-buffer-waste-visualizer/circular-buffer-waste-visualizer.png
 twitter:image: /sims/circular-buffer-waste-visualizer/circular-buffer-waste-visualizer.png
 social:

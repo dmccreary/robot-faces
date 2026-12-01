@@ -1,7 +1,7 @@
 ---
 title: Frame Buffer Size Calculator
 description: Interactive p5.js MicroSim for frame buffer size calculator.
-image: /sims/buffer-size-calculator/buffer-size-calculator.png
+image: sims/buffer-size-calculator/buffer-size-calculator.png
 og:image: /sims/buffer-size-calculator/buffer-size-calculator.png
 twitter:image: /sims/buffer-size-calculator/buffer-size-calculator.png
 social:

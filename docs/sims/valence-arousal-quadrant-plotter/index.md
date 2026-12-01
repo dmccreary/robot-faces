@@ -1,7 +1,7 @@
 ---
 title: Valence-Arousal Quadrant Plotter
 description: Interactive p5.js MicroSim for valence-arousal quadrant plotter.
-image: /sims/valence-arousal-quadrant-plotter/valence-arousal-quadrant-plotter.png
+image: sims/valence-arousal-quadrant-plotter/valence-arousal-quadrant-plotter.png
 og:image: /sims/valence-arousal-quadrant-plotter/valence-arousal-quadrant-plotter.png
 twitter:image: /sims/valence-arousal-quadrant-plotter/valence-arousal-quadrant-plotter.png
 social:

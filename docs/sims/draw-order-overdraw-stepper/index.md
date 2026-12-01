@@ -1,7 +1,7 @@
 ---
 title: Draw Order and Overdraw Stepper
 description: Interactive p5.js MicroSim for draw order and overdraw stepper.
-image: /sims/draw-order-overdraw-stepper/draw-order-overdraw-stepper.png
+image: sims/draw-order-overdraw-stepper/draw-order-overdraw-stepper.png
 og:image: /sims/draw-order-overdraw-stepper/draw-order-overdraw-stepper.png
 twitter:image: /sims/draw-order-overdraw-stepper/draw-order-overdraw-stepper.png
 social:

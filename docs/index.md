@@ -1,9 +1,11 @@
 ---
 title: Robot Faces
 description: Learn to program expressive robot faces on low-cost OLED and color displays using MicroPython — a hands-on computational thinking course for high school robotics students.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

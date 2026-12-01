@@ -1,7 +1,7 @@
 ---
 title: Bitwise Operator and Shift Visualizer
 description: Interactive p5.js MicroSim for bitwise operator and shift visualizer.
-image: /sims/bitwise-shift-visualizer/bitwise-shift-visualizer.png
+image: sims/bitwise-shift-visualizer/bitwise-shift-visualizer.png
 og:image: /sims/bitwise-shift-visualizer/bitwise-shift-visualizer.png
 twitter:image: /sims/bitwise-shift-visualizer/bitwise-shift-visualizer.png
 social:

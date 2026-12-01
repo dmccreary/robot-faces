@@ -1,7 +1,7 @@
 ---
 title: Capstone Rubric Scoring Tool
 description: Interactive p5.js MicroSim for capstone rubric scoring tool.
-image: /sims/capstone-rubric-scoring-tool/capstone-rubric-scoring-tool.png
+image: sims/capstone-rubric-scoring-tool/capstone-rubric-scoring-tool.png
 og:image: /sims/capstone-rubric-scoring-tool/capstone-rubric-scoring-tool.png
 twitter:image: /sims/capstone-rubric-scoring-tool/capstone-rubric-scoring-tool.png
 social:
