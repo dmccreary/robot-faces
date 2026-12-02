@@ -4,6 +4,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/robot-faces/)
 [![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?logo=micropython&logoColor=white)](https://micropython.org/)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -92,10 +93,12 @@ git clone https://github.com/dmccreary/robot-faces.git
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical
 ```
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open `http://localhost:8000` in your browser. Edits to files under `docs/` reload automatically.
@@ -104,11 +107,12 @@ Open `http://localhost:8000` in your browser. Edits to files under `docs/` reloa
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Load Code onto a Microcontroller
 
@@ -215,6 +219,7 @@ This project stands on the shoulders of the open source community:
 - **[Thonny](https://thonny.org/)** — the beginner-friendly Python IDE students use to talk to their boards
 - **[MkDocs](https://www.mkdocs.org/)** — static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — the responsive theme powering this site
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — creative coding library from NYU ITP, behind most of the MicroSims
 - **[vis-network](https://visjs.org/)** — network visualization for the learning graph viewer
 - **[Chart.js](https://www.chartjs.org/)** — charting for the data-driven simulations
