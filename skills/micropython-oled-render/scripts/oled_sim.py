@@ -11,7 +11,7 @@ import types
 
 from PIL import Image, ImageDraw
 
-import font8x8
+from petme128_font import FONT  # MicroPython's real 8x8 text font
 
 MONO_VLSB = 0
 RGB565 = 1
@@ -133,19 +133,30 @@ class FrameBuffer:
             self._draw.polygon(pts, outline=c)
 
     def text(self, s, x, y, c=1):
-        # MicroPython's framebuf font is an 8x8 cell per character, drawn
-        # transparently (only lit pixels are written). Glyph shapes come from
-        # font8x8.py: the cell and layout are exact, letterforms are close.
-        for i, ch in enumerate(s):
-            code = ord(ch)
-            if not font8x8.FIRST <= code <= font8x8.LAST:
-                code = 0x20
-            glyph = font8x8.GLYPHS[code - font8x8.FIRST]
-            for row in range(8):
-                bits = glyph[row]
-                for col in range(8):
-                    if bits & (0x80 >> col):
-                        self.pixel(x + i * 8 + col, y + row, c)
+        # Pixel-exact: the same steps as framebuf_text() in MicroPython's
+        # extmod/modframebuf.c, with the same font. Only a str or bytes is
+        # accepted (a Pico refuses oled.text(42, ...)), the text is drawn one
+        # UTF-8 byte at a time (so "é" is two blocks), codes outside 32-127
+        # draw character 127, a zero byte ends the text, and only the 1 bits
+        # are drawn: the 0 bits leave whatever was there.
+        if isinstance(s, str):
+            data = s.encode()
+        elif isinstance(s, bytes):
+            data = s
+        else:
+            raise TypeError(f"can't convert '{type(s).__name__}' object to str implicitly")
+        for code in data:
+            if code == 0:
+                break
+            if code < 32 or code > 127:
+                code = 127
+            glyph = FONT[(code - 32) * 8:(code - 32) * 8 + 8]
+            for column in glyph:  # each byte is one column, top pixel in bit 0
+                if 0 <= x < self.width:
+                    for row in range(8):
+                        if column >> row & 1 and 0 <= y + row < self.height:
+                            self._img.putpixel((x, y + row), c)
+                x += 1
 
     def scroll(self, dx, dy):
         shifted = Image.new("L", (self.width, self.height), 0)

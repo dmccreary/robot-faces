@@ -32,7 +32,9 @@ numbered files `{stem}_frame001.png`, `{stem}_frame002.png`, ... are written nex
 
 `scripts/oled_sim.py` fakes `machine`, `utime`, `micropython`, `urandom`, `framebuf`, and
 `ssd1306` in `sys.modules` and implements the framebuf drawing primitives on top of Pillow's
-`ImageDraw`. Text is drawn from an 8x8 bitmap font (`scripts/font8x8.py`). `machine.Pin` inputs
+`ImageDraw`. Text is pixel-exact: `text()` follows MicroPython's own `framebuf` code and draws with its real
+8x8 font (`scripts/petme128_font.py`, taken from the MicroPython v1.29.0 firmware and checked
+against screens read off a real robot). `machine.Pin` inputs
 configured with `PULL_UP` read 1 (released) until `--press` schedules a press, and `utime` runs on
 a fake clock that `sleep_ms()` advances, so debounce and `ticks_diff()` timers behave. `scripts/render_oled.py` runs the target script with `runpy.run_path`, and the
 faked `.show()` method captures the current buffer as a frame. Since these scripts almost
@@ -91,7 +93,8 @@ poses of a blink). Its `SHOTS` table says which frames and button presses to use
 
 ## Known limitations
 
-- `text()` uses the same 8x8 cell as MicroPython but different letterforms, so line lengths and positions are exact and glyph shapes are close.
+- `text`, `hline`, `vline`, `line`, `rect` and `fill_rect` matched MicroPython pixel for pixel in a side-by-side test.
+- `text()` accepts only a str or bytes, like a real Pico: `oled.text(42, 0, 0)` raises `TypeError`, so wrap numbers in `str()`.
 - Ellipses, arcs and polygons are rasterized by Pillow, not MicroPython's integer algorithm, so an edge can differ from the real display by a pixel. Do not use these images to compare two ways of drawing the same shape.
 - Nothing about speed is simulated. Anything a script prints about timing or frames per second is meaningless here.
 - The script must be valid **Python 3** syntax. A few legacy MicroPython files use
