@@ -22,7 +22,7 @@ WHAT THESE IMAGES ARE NOT
 
 They come from a simulator, so they are evidence of what the code DRAWS, not
 of what a student will see on a panel. See render_oled_labs.py for the
-simulator's limits (Pillow curves, 8x8 font approximation, no timing).
+simulator's limits (Pillow curves, no timing; text is pixel-exact).
 """
 
 import argparse

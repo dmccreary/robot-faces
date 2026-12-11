@@ -29,11 +29,11 @@ shows seven emotions or five poses of a blink in a single picture.
 
 WHAT THESE IMAGES ARE NOT
 
-They come from a simulator, not a camera. Shapes are drawn with Pillow, so
-a curve can differ from the real display by a pixel here and there, and
-text uses an 8x8 font with the same cell as MicroPython's but slightly
-different letterforms. Nothing about timing is simulated, which is why no
-shot photographs a benchmark number or a frames-per-second reading.
+They come from a simulator, not a camera. Text, lines and rectangles are
+pixel-exact (text uses MicroPython's own 8x8 font), but ellipses and
+polygons are drawn with Pillow, so a curve can differ from the real display
+by a pixel here and there. Nothing about timing is simulated, which is why
+no shot photographs a benchmark number or a frames-per-second reading.
 """
 
 import argparse
